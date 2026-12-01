@@ -1,0 +1,9 @@
+radio,provincia,departamento,archivo,minuto,tipo,tema,lugar,cita_literal,nota
+Radio Mass Ica,Ica,Ica,20261130-2320_radio-mass-ica.aac,0:00-3:12,musica,,,,"Dos canciones, una en español y una en inglés. Sin locución. No se copian letras."
+Radio Hispana,Palpa,Ica,20261130-2324_radio-hispana.mp3,0:00-3:06,musica,,,,"Música tropical con coros. Sin locución: con el filtro de voz, Whisper no detectó habla. No se copian letras."
+Radio Maxima FM,Ica,Ica,20261130-2324_radio-maxima-fm.mp3,0:00-1:07,musica,,,,"Música sin locución."
+Radio Maxima FM,Ica,Ica,20261130-2324_radio-maxima-fm.mp3,1:07,publicidad,identificación de emisora,,www.italoradio.fm,"Nombra la web de otra emisora (Italo Radio): la señal del catálogo podría retransmitir otra radio. Revisar escuchando el minuto 1:07."
+Radio Maxima FM,Ica,Ica,20261130-2324_radio-maxima-fm.mp3,1:10-3:12,musica,,,,"Música sin locución. Sin el filtro de voz, Whisper inventa aquí ""¡Suscríbete!"" y ""Subtítulos realizados por la comunidad de Amara.org"": alucinaciones, no se dijeron."
+Radio WAU,Ica,Ica,20261130-2324_radio-wau.mp3,0:00-0:30,musica,,,,"Canción. No se copian letras."
+Radio WAU,Ica,Ica,20261130-2324_radio-wau.mp3,0:30-2:53,ruido,,,,"Whisper escribe ""Por música seleccionada"" para un tramo de 2,4 minutos de música: frase inventada, no una locución."
+Radio WAU,Ica,Ica,20261130-2324_radio-wau.mp3,2:53-3:04,publicidad,autopromoción de la emisora,,"Es la que despierta los mejores momentos de tu vida en Radio WOW. Seguimos presentándote los mejores recuerdos","Whisper escribe ""Radio WOW""; la emisora es Radio WAU. Revisar escuchando el minuto 2:53."

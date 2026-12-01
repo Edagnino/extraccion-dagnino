@@ -25,3 +25,6 @@ __pycache__/
 
 # Registros de ejecución
 *.log
+
+# Grabaciones de radio (material de terceros)
+audio/
