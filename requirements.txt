@@ -1,0 +1,10 @@
+# Entorno: Python 3.9.6 (sistema macOS), Apple M1, 8 GB RAM
+# Crear con:  python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+# Lista completa de dependencias: .venv/bin/pip freeze
+
+# OCR de los PDFs escaneados
+paddlepaddle==3.3.1
+paddleocr==3.7.0
+
+# Transcripción de audio (CPU, int8; no necesita ffmpeg)
+faster-whisper==1.2.1
