@@ -9,7 +9,7 @@ julio de 2026, qué peso tiene en ellos la minería y cuántos muertos y heridos
 contraste local, ¿de qué hablan las radios de Ica?
 
 **Informe:** [`informe/informe.docx`](informe/informe.docx)
-**Presentación:** *(enlace pendiente, paso 10)*
+**Presentación:** <https://claude.ai/artifact/EFQDkpE5eUhW1iXdGQPgok> (4 diapositivas)
 
 ## Qué hice
 
