@@ -28,3 +28,6 @@ __pycache__/
 
 # Grabaciones de radio (material de terceros)
 audio/
+
+# Archivos temporales de Word
+~$*

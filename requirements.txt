@@ -8,3 +8,6 @@ paddleocr==3.7.0
 
 # Transcripción de audio (CPU, int8; no necesita ffmpeg)
 faster-whisper==1.2.1
+
+# Informe en Word
+python-docx==1.2.0
