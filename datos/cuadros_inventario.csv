@@ -1,0 +1,81 @@
+mes,pdf,pagina,cuadro_n,titulo,csv
+2025-08,reporte-258-2025-08-escaneado.pdf,1,3,"PERÚ: CONFLICTOS SOCIALES POR ESTADO, SEGÚN REGIÓN, AGOSTO 2025",conflictos_por_region
+2025-08,reporte-258-2025-08-escaneado.pdf,2,7,"PERÚ: CONFLICTOS SOCIALES POR AUTORIDAD COMPETENTE, SEGÚN TIPO, AGOSTO 2025",conflictos_por_autoridad_y_tipo
+2025-08,reporte-258-2025-08-escaneado.pdf,2,8,"PERÚ: CONFLICTOS SOCIALES NUEVOS REGISTRADOS, POR MES, AGOSTO 2024-25",conflictos_nuevos_por_mes
+2025-08,reporte-258-2025-08-escaneado.pdf,3,15,"PERÚ: CONFLICTOS SOCIALES, SEGÚN TIPO, AGOSTO 2025",conflictos_por_tipo
+2025-08,reporte-258-2025-08-escaneado.pdf,4,17,"PERÚ: CONFLICTOS SOCIOAMBIENTALES, SEGÚN ACTIVIDAD, AGOSTO 2025",socioambientales_por_actividad
+2025-08,reporte-258-2025-08-escaneado.pdf,5,21,"PERÚ: MUERTOS Y/O HERIDOS EN CONFLICTOS SOCIALES, JULIO 2025",muertos_heridos_por_caso
+2025-08,reporte-258-2025-08-escaneado.pdf,5,22,"PERÚ: HERIDOS EN CONFLICTOS SOCIALES, AGOSTO 2024-25",heridos_por_mes
+2025-08,reporte-258-2025-08-escaneado.pdf,5,23,"PERÚ: MUERTOS EN CONFLICTOS SOCIALES, AGOSTO 2024-25",muertos_por_mes
+2025-09,reporte-259-2025-09-escaneado.pdf,1,3,"PERÚ: CONFLICTOS SOCIALES POR ESTADO, SEGÚN REGIÓN, SETIEMBRE 2025",conflictos_por_region
+2025-09,reporte-259-2025-09-escaneado.pdf,2,7,"PERÚ: CONFLICTOS SOCIALES POR AUTORIDAD COMPETENTE, SEGÚN TIPO, SETIEMBRE 2025",conflictos_por_autoridad_y_tipo
+2025-09,reporte-259-2025-09-escaneado.pdf,2,8,"PERÚ: CONFLICTOS SOCIALES NUEVOS REGISTRADOS, POR MES, SETIEMBRE 2024-25",conflictos_nuevos_por_mes
+2025-09,reporte-259-2025-09-escaneado.pdf,3,15,"PERÚ: CONFLICTOS SOCIALES, SEGÚN TIPO, SETIEMBRE 2025",conflictos_por_tipo
+2025-09,reporte-259-2025-09-escaneado.pdf,4,17,"PERÚ: CONFLICTOS SOCIOAMBIENTALES, SEGÚN ACTIVIDAD, SETIEMBRE 2025",socioambientales_por_actividad
+2025-09,reporte-259-2025-09-escaneado.pdf,5,21,"PERÚ: MUERTOS Y/O HERIDOS EN CONFLICTOS SOCIALES, SETIEMBRE 2025",muertos_heridos_por_caso
+2025-09,reporte-259-2025-09-escaneado.pdf,5,22,"PERÚ: HERIDOS EN CONFLICTOS SOCIALES, SETIEMBRE 2024-25",heridos_por_mes
+2025-09,reporte-259-2025-09-escaneado.pdf,5,23,"PERÚ: MUERTOS EN CONFLICTOS SOCIALES, SETIEMBRE 2024-25",muertos_por_mes
+2025-10,reporte-260-2025-10-escaneado.pdf,1,3,"PERÚ: CONFLICTOS SOCIALES POR ESTADO, SEGÚN REGIÓN, OCTUBRE 2025",conflictos_por_region
+2025-10,reporte-260-2025-10-escaneado.pdf,2,7,"PERÚ: CONFLICTOS SOCIALES POR AUTORIDAD COMPETENTE, SEGÚN TIPO, OCTUBRE 2025",conflictos_por_autoridad_y_tipo
+2025-10,reporte-260-2025-10-escaneado.pdf,2,8,"PERÚ: CONFLICTOS SOCIALES NUEVOS REGISTRADOS, POR MES, OCTUBRE 2024-25",conflictos_nuevos_por_mes
+2025-10,reporte-260-2025-10-escaneado.pdf,3,15,"PERÚ: CONFLICTOS SOCIALES, SEGÚN TIPO, OCTUBRE 2025",conflictos_por_tipo
+2025-10,reporte-260-2025-10-escaneado.pdf,4,17,"PERÚ: CONFLICTOS SOCIOAMBIENTALES, SEGÚN ACTIVIDAD, OCTUBRE 2025",socioambientales_por_actividad
+2025-10,reporte-260-2025-10-escaneado.pdf,5,21,"PERÚ: MUERTOS Y/O HERIDOS EN CONFLICTOS SOCIALES, OCTUBRE 2025",muertos_heridos_por_caso
+2025-10,reporte-260-2025-10-escaneado.pdf,5,22,"PERÚ: HERIDOS EN CONFLICTOS SOCIALES, OCTUBRE 2024-25",heridos_por_mes
+2025-12,reporte-262-2025-12-escaneado.pdf,1,3,"PERÚ: CONFLICTOS SOCIALES POR ESTADO, SEGÚN REGIÓN, DICIEMBRE 2025",conflictos_por_region
+2025-12,reporte-262-2025-12-escaneado.pdf,2,7,"PERÚ: CONFLICTOS SOCIALES POR AUTORIDAD COMPETENTE, SEGÚN TIPO, DICIEMBRE 2025",conflictos_por_autoridad_y_tipo
+2025-12,reporte-262-2025-12-escaneado.pdf,2,8,"PERÚ: CONFLICTOS SOCIALES NUEVOS REGISTRADOS, POR MES, DICIEMBRE 2024-25",conflictos_nuevos_por_mes
+2025-12,reporte-262-2025-12-escaneado.pdf,3,15,"PERÚ: CONFLICTOS SOCIALES, SEGÚN TIPO, DICIEMBRE 2025",conflictos_por_tipo
+2025-12,reporte-262-2025-12-escaneado.pdf,4,17,"PERÚ: CONFLICTOS SOCIOAMBIENTALES, SEGÚN ACTIVIDAD, DICIEMBRE 2025",socioambientales_por_actividad
+2025-12,reporte-262-2025-12-escaneado.pdf,5,21,"PERÚ: MUERTOS Y/O HERIDOS EN CONFLICTOS SOCIALES, DICIEMBRE 2025",muertos_heridos_por_caso
+2025-12,reporte-262-2025-12-escaneado.pdf,5,22,"PERÚ: HERIDOS EN CONFLICTOS SOCIALES, DICIEMBRE 2024-25",heridos_por_mes
+2025-12,reporte-262-2025-12-escaneado.pdf,5,23,"PERÚ: MUERTOS EN CONFLICTOS SOCIALES, DICIEMBRE 2024-25",muertos_por_mes
+2026-02,reporte-264-2026-02-escaneado.pdf,1,3,"PERÚ: CONFLICTOS SOCIALES POR ESTADO, SEGÚN REGIÓN, FEBRERO 2026",conflictos_por_region
+2026-02,reporte-264-2026-02-escaneado.pdf,2,7,"PERÚ: CONFLICTOS SOCIALES POR AUTORIDAD COMPETENTE, SEGÚN TIPO, FEBRERO 2026",conflictos_por_autoridad_y_tipo
+2026-02,reporte-264-2026-02-escaneado.pdf,2,8,"PERÚ: CONFLICTOS SOCIALES NUEVOS REGISTRADOS, POR MES, FEBRERO 2025-26",conflictos_nuevos_por_mes
+2026-02,reporte-264-2026-02-escaneado.pdf,3,15,"PERÚ: CONFLICTOS SOCIALES, SEGÚN TIPO, FEBRERO 2026",conflictos_por_tipo
+2026-02,reporte-264-2026-02-escaneado.pdf,4,17,"PERÚ: CONFLICTOS SOCIOAMBIENTALES, SEGÚN ACTIVIDAD, FEBRERO 2026",socioambientales_por_actividad
+2026-02,reporte-264-2026-02-escaneado.pdf,5,23,"PERÚ: MUERTOS Y/O HERIDOS EN CONFLICTOS SOCIALES, FEBRERO 2026",muertos_heridos_por_caso
+2026-02,reporte-264-2026-02-escaneado.pdf,5,24,"PERÚ: HERIDOS EN CONFLICTOS SOCIALES, FEBRERO 2025-26",heridos_por_mes
+2026-03,reporte-265-2026-03-escaneado.pdf,1,3,"PERÚ: CONFLICTOS SOCIALES POR ESTADO, SEGÚN REGIÓN, MARZO 2026",conflictos_por_region
+2026-03,reporte-265-2026-03-escaneado.pdf,2,7,"PERÚ: CONFLICTOS SOCIALES POR AUTORIDAD COMPETENTE, SEGÚN TIPO, MARZO 2026",conflictos_por_autoridad_y_tipo
+2026-03,reporte-265-2026-03-escaneado.pdf,2,8,"PERÚ: CONFLICTOS SOCIALES NUEVOS REGISTRADOS, POR MES, MARZO 2025-26",conflictos_nuevos_por_mes
+2026-03,reporte-265-2026-03-escaneado.pdf,3,15,"PERÚ: CONFLICTOS SOCIALES, SEGÚN TIPO, MARZO 2026",conflictos_por_tipo
+2026-03,reporte-265-2026-03-escaneado.pdf,4,17,"PERÚ: CONFLICTOS SOCIOAMBIENTALES, SEGÚN ACTIVIDAD, MARZO 2026",socioambientales_por_actividad
+2026-03,reporte-265-2026-03-escaneado.pdf,5,23,"PERÚ: MUERTOS Y/O HERIDOS EN CONFLICTOS SOCIALES, MARZO 2026",muertos_heridos_por_caso
+2026-03,reporte-265-2026-03-escaneado.pdf,5,24,"PERÚ: HERIDOS EN CONFLICTOS SOCIALES, MARZO 2025-26",heridos_por_mes
+2026-03,reporte-265-2026-03-escaneado.pdf,5,25,"PERÚ: MUERTOS EN CONFLICTOS SOCIALES, MARZO 2025-26",muertos_por_mes
+2026-03,reporte-265-2026-03-escaneado.pdf,5,26,"PERÚ: ACTUACIONES DEFENSORIALES EN CONFLICTOS SOCIALES,",
+2026-04,reporte-266-2026-04-escaneado.pdf,1,3,"PERÚ: CONFLICTOS SOCIALES POR ESTADO, SEGÚN REGIÓN, ABRIL 2026",conflictos_por_region
+2026-04,reporte-266-2026-04-escaneado.pdf,2,7,"PERÚ: CONFLICTOS SOCIALES POR AUTORIDAD COMPETENTE, SEGÚN TIPO, ABRIL 2026",conflictos_por_autoridad_y_tipo
+2026-04,reporte-266-2026-04-escaneado.pdf,2,8,"PERÚ: CONFLICTOS SOCIALES NUEVOS REGISTRADOS, POR MES, ABRIL 2025-26",conflictos_nuevos_por_mes
+2026-04,reporte-266-2026-04-escaneado.pdf,3,13,"PERÚ: CONFLICTOS SOCIALES, SEGÚN TIPO, ABRIL 2026",conflictos_por_tipo
+2026-04,reporte-266-2026-04-escaneado.pdf,4,15,"PERÚ: CONFLICTOS SOCIOAMBIENTALES, SEGÚN ACTIVIDAD, ABRIL 2026",socioambientales_por_actividad
+2026-04,reporte-266-2026-04-escaneado.pdf,5,21,"PERÚ: MUERTOS Y/O HERIDOS EN CONFLICTOS SOCIALES, ABRIL 2026",muertos_heridos_por_caso
+2026-04,reporte-266-2026-04-escaneado.pdf,5,22,"PERÚ: HERIDOS EN CONFLICTOS SOCIALES, ABRIL 2025-26",heridos_por_mes
+2026-04,reporte-266-2026-04-escaneado.pdf,5,23,"PERÚ: MUERTOS EN CONFLICTOS SOCIALES, ABRIL 2025-26",muertos_por_mes
+2026-05,reporte-267-2026-05-escaneado.pdf,1,3,"PERÚ: CONFLICTOS SOCIALES POR ESTADO, SEGÚN REGIÓN, MAYO 2026",conflictos_por_region
+2026-05,reporte-267-2026-05-escaneado.pdf,2,7,"PERÚ: CONFLICTOS SOCIALES POR AUTORIDAD COMPETENTE, SEGÚN TIPO, MAYO 2026",conflictos_por_autoridad_y_tipo
+2026-05,reporte-267-2026-05-escaneado.pdf,2,8,"PERÚ: CONFLICTOS SOCIALES NUEVOS REGISTRADOS, POR MES, MAYO 2025-26",conflictos_nuevos_por_mes
+2026-05,reporte-267-2026-05-escaneado.pdf,3,13,"PERÚ: CONFLICTOS SOCIALES, SEGÚN TIPO, MAYO 2026",conflictos_por_tipo
+2026-05,reporte-267-2026-05-escaneado.pdf,4,15,"PERÚ: CONFLICTOS SOCIOAMBIENTALES, SEGÚN ACTIVIDAD, MAYO 2026",socioambientales_por_actividad
+2026-05,reporte-267-2026-05-escaneado.pdf,4,16,"PERÚ: CONFLICTOS SOCIOAMBIENTALES REGISTRADOS, POR MES, MAYO 2025-26",
+2026-05,reporte-267-2026-05-escaneado.pdf,5,21,"PERÚ: MUERTOS Y/O HERIDOS EN CONFLICTOS SOCIALES, MAYO 2026",muertos_heridos_por_caso
+2026-05,reporte-267-2026-05-escaneado.pdf,5,22,"PERÚ: HERIDOS EN CONFLICTOS SOCIALES, MAYO 2025-26",heridos_por_mes
+2026-05,reporte-267-2026-05-escaneado.pdf,5,23,"PERÚ: MUERTOS EN CONFLICTOS SOCIALES, MAYO 2025-26",muertos_por_mes
+2026-06,reporte-268-2026-06-escaneado.pdf,1,3,"PERÚ: CONFLICTOS SOCIALES POR ESTADO, SEGÚN REGIÓN, JUNIO 2026",conflictos_por_region
+2026-06,reporte-268-2026-06-escaneado.pdf,2,7,"PERÚ: CONFLICTOS SOCIALES POR AUTORIDAD COMPETENTE, SEGÚN TIPO, JUNIO 2026",conflictos_por_autoridad_y_tipo
+2026-06,reporte-268-2026-06-escaneado.pdf,2,8,"PERÚ: CONFLICTOS SOCIALES NUEVOS REGISTRADOS, POR MES, JUNIO 2025-26",conflictos_nuevos_por_mes
+2026-06,reporte-268-2026-06-escaneado.pdf,3,13,"PERÚ: CONFLICTOS SOCIALES, SEGÚN TIPO, JUNIO 2026",conflictos_por_tipo
+2026-06,reporte-268-2026-06-escaneado.pdf,4,15,"PERÚ: CONFLICTOS SOCIOAMBIENTALES, SEGÚN ACTIVIDAD, JUNIO 2026",socioambientales_por_actividad
+2026-06,reporte-268-2026-06-escaneado.pdf,5,21,"PERÚ: MUERTOS Y/O HERIDOS EN CONFLICTOS SOCIALES, JUNIO 2026",muertos_heridos_por_caso
+2026-07,reporte-269-2026-07-escaneado.pdf,1,3,"PERÚ: CONFLICTOS SOCIALES POR ESTADO, SEGÚN REGIÓN, JULIO 2026",conflictos_por_region
+2026-07,reporte-269-2026-07-escaneado.pdf,2,7,"PERÚ: CONFLICTOS SOCIALES POR AUTORIDAD COMPETENTE, SEGÚN TIPO, JULIO 2026",conflictos_por_autoridad_y_tipo
+2026-07,reporte-269-2026-07-escaneado.pdf,2,8,"PERÚ: CONFLICTOS SOCIALES NUEVOS REGISTRADOS, POR MES, JULIO 2025-26",conflictos_nuevos_por_mes
+2026-07,reporte-269-2026-07-escaneado.pdf,3,13,"PERÚ: CONFLICTOS SOCIALES, SEGÚN TIPO, JULIO 2026",conflictos_por_tipo
+2026-07,reporte-269-2026-07-escaneado.pdf,4,15,"PERÚ: CONFLICTOS SOCIOAMBIENTALES, SEGÚN ACTIVIDAD, JULIO 2026",socioambientales_por_actividad
+2026-07,reporte-269-2026-07-escaneado.pdf,4,16,"PERÚ: CONFLICTOS SOCIOAMBIENTALES REGISTRADOS, POR MES, JULIO 2025-26",
+2026-07,reporte-269-2026-07-escaneado.pdf,5,21,"PERÚ: MUERTOS Y/O HERIDOS EN CONFLICTOS SOCIALES, JULIO 2026",muertos_heridos_por_caso
+2026-07,reporte-269-2026-07-escaneado.pdf,5,22,"PERÚ: HERIDOS EN CONFLICTOS SOCIALES, JULIO 2025-26",heridos_por_mes
+2026-07,reporte-269-2026-07-escaneado.pdf,5,23,"PERÚ: MUERTOS EN CONFLICTOS SOCIALES, JULIO 2025-26",muertos_por_mes
+2026-07,reporte-269-2026-07-escaneado.pdf,5,24,"PERÚ: ACTUACIONES DEFENSORIALES EN CONFLICTOS SOCIALES,",

@@ -22,3 +22,6 @@ __pycache__/
 
 # Sistema
 .DS_Store
+
+# Registros de ejecución
+*.log

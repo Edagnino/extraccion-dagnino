@@ -1,0 +1,18 @@
+mes,pdf,pagina,cuadro,control,detalle
+2026-07,reporte-269-2026-07-escaneado.pdf,2,conflictos_nuevos_por_mes (N° 8),series,"2026-05: este reporte dice 4, otros 2 reportes dicen 8"
+2026-04,reporte-266-2026-04-escaneado.pdf,2,conflictos_por_autoridad_y_tipo (N° 7),entre cuadros,"'Otros asuntos': total 7, pero el cuadro según tipo (pág. 3) dice 6"
+2026-04,reporte-266-2026-04-escaneado.pdf,2,conflictos_por_autoridad_y_tipo (N° 7),entre cuadros,"'Demarcación territorial': total 6, pero el cuadro según tipo (pág. 3) dice 7"
+2026-07,reporte-269-2026-07-escaneado.pdf,2,conflictos_por_autoridad_y_tipo (N° 7),entre cuadros,"'Asuntos de gobierno local': total 18, pero el cuadro según tipo (pág. 3) dice 12"
+2026-07,reporte-269-2026-07-escaneado.pdf,2,conflictos_por_autoridad_y_tipo (N° 7),entre cuadros,"'Asuntos de gobierno regional': total 12, pero el cuadro según tipo (pág. 3) dice 18"
+2026-07,reporte-269-2026-07-escaneado.pdf,2,conflictos_por_autoridad_y_tipo (N° 7),entre cuadros,"'Comunal': total 11, pero el cuadro según tipo (pág. 3) dice 10"
+2026-07,reporte-269-2026-07-escaneado.pdf,2,conflictos_por_autoridad_y_tipo (N° 7),entre cuadros,"'Otros asuntos': total 10, pero el cuadro según tipo (pág. 3) dice 7"
+2026-07,reporte-269-2026-07-escaneado.pdf,2,conflictos_por_autoridad_y_tipo (N° 7),entre cuadros,"'Demarcación territorial': total 7, pero el cuadro según tipo (pág. 3) dice 11"
+2026-02,reporte-264-2026-02-escaneado.pdf,1,conflictos_por_region (N° 3),nombres,se escribe 'Multiregional' y en 9 meses 'Multirregional'
+2026-04,reporte-266-2026-04-escaneado.pdf,1,conflictos_por_region (N° 3),categorías,falta 'Callao' (aparece en 6 de 10 meses)
+2026-05,reporte-267-2026-05-escaneado.pdf,1,conflictos_por_region (N° 3),categorías,falta 'Callao' (aparece en 6 de 10 meses)
+2026-06,reporte-268-2026-06-escaneado.pdf,1,conflictos_por_region (N° 3),categorías,falta 'Callao' (aparece en 6 de 10 meses)
+2026-07,reporte-269-2026-07-escaneado.pdf,1,conflictos_por_region (N° 3),categorías,falta 'Callao' (aparece en 6 de 10 meses)
+2025-09,reporte-259-2025-09-escaneado.pdf,5,heridos_por_mes (N° 22),series,"2025-09: este reporte dice 1, otros 7 reportes dicen -"
+2026-07,reporte-269-2026-07-escaneado.pdf,5,muertos_heridos_por_caso (N° 21),sumas,"columna heridos_total: las filas suman 7, pero el TOTAL dice -"
+2026-07,reporte-269-2026-07-escaneado.pdf,5,muertos_heridos_por_caso (N° 21),sumas,"columna heridos_civiles: las filas suman 7, pero el TOTAL dice -"
+2025-08,reporte-258-2025-08-escaneado.pdf,4,socioambientales_por_actividad (N° 17),sumas,"columna casos: las filas suman 100, pero el TOTAL dice 98"
